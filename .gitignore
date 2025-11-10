@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Django specific
+*.log
+*.pot
+*.pyc
+db.sqlite3
+media/
+staticfiles/
+local_settings.py
+
+# Environment
+.env
+.env.*
+*.env
+secret.py
+secrets.json
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Coverage and test
+htmlcov/
+.tox/
+.coverage
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+
+# Migrations (optional — if you don't want to track initial migrations)
+# */migrations/__pycache__/
+# */migrations/*.py
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/

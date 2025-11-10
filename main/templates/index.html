@@ -1,0 +1,33 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Receipt Management</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}" />
+  </head>
+  <body>
+    <div class="container">
+      <h3>Receipt Management App</h3>
+      <hr />
+      <!-- PDF Upload Form -->
+      <form id="uploadForm" enctype="multipart/form-data">
+        {% csrf_token %}
+        <div id="file-name" class="file-name">No file selected.</div>
+        <div class="file-upload-wrapper">
+          <input type="file" id="pdf_file" class="file-input" name="receipt" accept=".pdf"/>
+          <label for="pdf_file" class="file-label"> 📂 Choose File </label>
+        </div>
+        <div id="result"></div>
+        <button class="primary-button" type="submit">Submit</button>
+      </form>
+      <p id="uploadStatus"></p>
+      <hr>
+      <h2>Uploaded Receipts</h2>
+      <div id="receiptsContainer">
+        <p>Loading receipts...</p>
+      </div>
+      </div>
+    <script src="{% static 'script.js' %}"></script>
+  </body>
+</html>
